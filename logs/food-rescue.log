@@ -1,0 +1,198 @@
+2025-11-01T18:30:03.195+05:30  INFO 27332 --- [FoodRescue] [restartedMain] c.e.FoodRescue.FoodRescueApplication     : Starting FoodRescueApplication using Java 17.0.12 with PID 27332 (C:\Users\hp\Downloads\FoodRescue\FoodRescue\target\classes started by hp in C:\Users\hp\Downloads\FoodRescue\FoodRescue)
+2025-11-01T18:30:03.198+05:30 DEBUG 27332 --- [FoodRescue] [restartedMain] c.e.FoodRescue.FoodRescueApplication     : Running with Spring Boot v3.5.7, Spring v6.2.12
+2025-11-01T18:30:03.199+05:30  INFO 27332 --- [FoodRescue] [restartedMain] c.e.FoodRescue.FoodRescueApplication     : No active profile set, falling back to 1 default profile: "default"
+2025-11-01T18:30:03.266+05:30  INFO 27332 --- [FoodRescue] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-11-01T18:30:03.267+05:30  INFO 27332 --- [FoodRescue] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-11-01T18:30:04.183+05:30  INFO 27332 --- [FoodRescue] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-01T18:30:04.288+05:30  INFO 27332 --- [FoodRescue] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 86 ms. Found 7 JPA repository interfaces.
+2025-11-01T18:30:05.047+05:30  INFO 27332 --- [FoodRescue] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2025-11-01T18:30:05.064+05:30  INFO 27332 --- [FoodRescue] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-01T18:30:05.066+05:30  INFO 27332 --- [FoodRescue] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2025-11-01T18:30:05.136+05:30  INFO 27332 --- [FoodRescue] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-01T18:30:05.137+05:30  INFO 27332 --- [FoodRescue] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1869 ms
+2025-11-01T18:30:05.334+05:30  INFO 27332 --- [FoodRescue] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-01T18:30:05.393+05:30  INFO 27332 --- [FoodRescue] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.33.Final
+2025-11-01T18:30:05.432+05:30  INFO 27332 --- [FoodRescue] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-11-01T18:30:05.778+05:30  INFO 27332 --- [FoodRescue] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-01T18:30:05.818+05:30  INFO 27332 --- [FoodRescue] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-11-01T18:30:06.096+05:30  INFO 27332 --- [FoodRescue] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@179e3c6b
+2025-11-01T18:30:06.099+05:30  INFO 27332 --- [FoodRescue] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-11-01T18:30:06.179+05:30  WARN 27332 --- [FoodRescue] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-01T18:30:06.181+05:30  WARN 27332 --- [FoodRescue] [restartedMain] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-11-01T18:30:06.208+05:30  INFO 27332 --- [FoodRescue] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-01T18:30:07.448+05:30  INFO 27332 --- [FoodRescue] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-01T18:30:09.517+05:30  INFO 27332 --- [FoodRescue] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-01T18:30:09.942+05:30  INFO 27332 --- [FoodRescue] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-11-01T18:30:10.433+05:30  WARN 27332 --- [FoodRescue] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-01T18:30:10.479+05:30  INFO 27332 --- [FoodRescue] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2025-11-01T18:30:10.571+05:30  INFO 27332 --- [FoodRescue] [restartedMain] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page template: index
+2025-11-01T18:30:11.092+05:30  INFO 27332 --- [FoodRescue] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-11-01T18:30:11.133+05:30  INFO 27332 --- [FoodRescue] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2025-11-01T18:30:11.146+05:30  INFO 27332 --- [FoodRescue] [restartedMain] c.e.FoodRescue.FoodRescueApplication     : Started FoodRescueApplication in 8.49 seconds (process running for 8.984)
+2025-11-01T18:31:31.555+05:30  INFO 27332 --- [FoodRescue] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-01T18:31:31.600+05:30  INFO 27332 --- [FoodRescue] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-11-01T18:31:31.607+05:30  INFO 27332 --- [FoodRescue] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-01T18:31:31.613+05:30  INFO 27332 --- [FoodRescue] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-11-01T18:31:31.631+05:30  INFO 27332 --- [FoodRescue] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-11-01T18:32:56.450+05:30  INFO 23680 --- [FoodRescue] [restartedMain] c.e.FoodRescue.FoodRescueApplication     : Starting FoodRescueApplication using Java 17.0.12 with PID 23680 (C:\Users\hp\Downloads\FoodRescue\FoodRescue\target\classes started by hp in C:\Users\hp\Downloads\FoodRescue\FoodRescue)
+2025-11-01T18:32:56.452+05:30 DEBUG 23680 --- [FoodRescue] [restartedMain] c.e.FoodRescue.FoodRescueApplication     : Running with Spring Boot v3.5.7, Spring v6.2.12
+2025-11-01T18:32:56.453+05:30  INFO 23680 --- [FoodRescue] [restartedMain] c.e.FoodRescue.FoodRescueApplication     : No active profile set, falling back to 1 default profile: "default"
+2025-11-01T18:32:56.520+05:30  INFO 23680 --- [FoodRescue] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-11-01T18:32:56.521+05:30  INFO 23680 --- [FoodRescue] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-11-01T18:32:57.388+05:30  INFO 23680 --- [FoodRescue] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-01T18:32:57.490+05:30  INFO 23680 --- [FoodRescue] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 91 ms. Found 7 JPA repository interfaces.
+2025-11-01T18:32:58.212+05:30  INFO 23680 --- [FoodRescue] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2025-11-01T18:32:58.235+05:30  INFO 23680 --- [FoodRescue] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-01T18:32:58.237+05:30  INFO 23680 --- [FoodRescue] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2025-11-01T18:32:58.315+05:30  INFO 23680 --- [FoodRescue] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-01T18:32:58.316+05:30  INFO 23680 --- [FoodRescue] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1794 ms
+2025-11-01T18:32:58.509+05:30  INFO 23680 --- [FoodRescue] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-01T18:32:58.576+05:30  INFO 23680 --- [FoodRescue] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.33.Final
+2025-11-01T18:32:58.614+05:30  INFO 23680 --- [FoodRescue] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-11-01T18:32:58.937+05:30  INFO 23680 --- [FoodRescue] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-01T18:32:58.978+05:30  INFO 23680 --- [FoodRescue] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-11-01T18:32:59.176+05:30  INFO 23680 --- [FoodRescue] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6224637c
+2025-11-01T18:32:59.180+05:30  INFO 23680 --- [FoodRescue] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-11-01T18:32:59.260+05:30  WARN 23680 --- [FoodRescue] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-01T18:32:59.261+05:30  WARN 23680 --- [FoodRescue] [restartedMain] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-11-01T18:32:59.286+05:30  INFO 23680 --- [FoodRescue] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-01T18:33:00.560+05:30  INFO 23680 --- [FoodRescue] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-01T18:33:00.747+05:30  INFO 23680 --- [FoodRescue] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-01T18:33:01.181+05:30  INFO 23680 --- [FoodRescue] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-11-01T18:33:01.679+05:30  WARN 23680 --- [FoodRescue] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-01T18:33:01.745+05:30  INFO 23680 --- [FoodRescue] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2025-11-01T18:33:01.835+05:30  INFO 23680 --- [FoodRescue] [restartedMain] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page template: index
+2025-11-01T18:33:02.433+05:30  INFO 23680 --- [FoodRescue] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-11-01T18:33:02.479+05:30  INFO 23680 --- [FoodRescue] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2025-11-01T18:33:02.490+05:30  INFO 23680 --- [FoodRescue] [restartedMain] c.e.FoodRescue.FoodRescueApplication     : Started FoodRescueApplication in 6.593 seconds (process running for 7.066)
+2025-11-01T18:33:16.654+05:30  INFO 23680 --- [FoodRescue] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-01T18:33:16.778+05:30  INFO 23680 --- [FoodRescue] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-11-01T18:33:16.793+05:30  INFO 23680 --- [FoodRescue] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-01T18:33:16.798+05:30  INFO 23680 --- [FoodRescue] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-11-01T18:33:16.815+05:30  INFO 23680 --- [FoodRescue] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-11-01T18:35:10.103+05:30  INFO 19320 --- [FoodRescue] [restartedMain] c.e.FoodRescue.FoodRescueApplication     : Starting FoodRescueApplication using Java 17.0.12 with PID 19320 (C:\Users\hp\Downloads\FoodRescue\FoodRescue\target\classes started by hp in C:\Users\hp\Downloads\FoodRescue\FoodRescue)
+2025-11-01T18:35:10.106+05:30 DEBUG 19320 --- [FoodRescue] [restartedMain] c.e.FoodRescue.FoodRescueApplication     : Running with Spring Boot v3.5.7, Spring v6.2.12
+2025-11-01T18:35:10.108+05:30  INFO 19320 --- [FoodRescue] [restartedMain] c.e.FoodRescue.FoodRescueApplication     : No active profile set, falling back to 1 default profile: "default"
+2025-11-01T18:35:10.176+05:30  INFO 19320 --- [FoodRescue] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-11-01T18:35:10.177+05:30  INFO 19320 --- [FoodRescue] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-11-01T18:35:11.053+05:30  INFO 19320 --- [FoodRescue] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-01T18:35:11.148+05:30  INFO 19320 --- [FoodRescue] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 84 ms. Found 7 JPA repository interfaces.
+2025-11-01T18:35:11.908+05:30  INFO 19320 --- [FoodRescue] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2025-11-01T18:35:11.928+05:30  INFO 19320 --- [FoodRescue] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-01T18:35:11.929+05:30  INFO 19320 --- [FoodRescue] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2025-11-01T18:35:11.998+05:30  INFO 19320 --- [FoodRescue] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-01T18:35:11.999+05:30  INFO 19320 --- [FoodRescue] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1821 ms
+2025-11-01T18:35:12.192+05:30  INFO 19320 --- [FoodRescue] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-01T18:35:12.259+05:30  INFO 19320 --- [FoodRescue] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.33.Final
+2025-11-01T18:35:12.299+05:30  INFO 19320 --- [FoodRescue] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-11-01T18:35:12.645+05:30  INFO 19320 --- [FoodRescue] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-01T18:35:12.698+05:30  INFO 19320 --- [FoodRescue] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-11-01T18:35:12.892+05:30  INFO 19320 --- [FoodRescue] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@514ac0fa
+2025-11-01T18:35:12.894+05:30  INFO 19320 --- [FoodRescue] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-11-01T18:35:12.948+05:30  WARN 19320 --- [FoodRescue] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-01T18:35:12.950+05:30  WARN 19320 --- [FoodRescue] [restartedMain] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-11-01T18:35:12.975+05:30  INFO 19320 --- [FoodRescue] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-01T18:35:14.174+05:30  INFO 19320 --- [FoodRescue] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-01T18:35:14.345+05:30  INFO 19320 --- [FoodRescue] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-01T18:35:14.759+05:30  INFO 19320 --- [FoodRescue] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-11-01T18:35:15.253+05:30  WARN 19320 --- [FoodRescue] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-01T18:35:15.302+05:30  INFO 19320 --- [FoodRescue] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2025-11-01T18:35:15.388+05:30  INFO 19320 --- [FoodRescue] [restartedMain] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page template: index
+2025-11-01T18:35:15.916+05:30  INFO 19320 --- [FoodRescue] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-11-01T18:35:15.959+05:30  INFO 19320 --- [FoodRescue] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2025-11-01T18:35:15.975+05:30  INFO 19320 --- [FoodRescue] [restartedMain] c.e.FoodRescue.FoodRescueApplication     : Started FoodRescueApplication in 6.471 seconds (process running for 6.952)
+2025-11-01T18:35:16.970+05:30  INFO 19320 --- [FoodRescue] [http-nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-01T18:35:16.971+05:30  INFO 19320 --- [FoodRescue] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-11-01T18:35:16.973+05:30  INFO 19320 --- [FoodRescue] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2025-11-01T18:50:50.114+05:30  WARN 19320 --- [FoodRescue] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m169ms396µs800ns).
+2025-11-01T19:02:36.999+05:30  INFO 19148 --- [FoodRescue] [main] c.e.F.FoodRescueApplicationTests         : Starting FoodRescueApplicationTests using Java 17.0.12 with PID 19148 (started by hp in C:\Users\hp\Downloads\FoodRescue\FoodRescue)
+2025-11-01T19:02:37.004+05:30 DEBUG 19148 --- [FoodRescue] [main] c.e.F.FoodRescueApplicationTests         : Running with Spring Boot v3.5.7, Spring v6.2.12
+2025-11-01T19:02:37.008+05:30  INFO 19148 --- [FoodRescue] [main] c.e.F.FoodRescueApplicationTests         : No active profile set, falling back to 1 default profile: "default"
+2025-11-01T19:02:38.998+05:30  INFO 19148 --- [FoodRescue] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-01T19:02:39.297+05:30  INFO 19148 --- [FoodRescue] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 258 ms. Found 7 JPA repository interfaces.
+2025-11-01T19:02:40.338+05:30  INFO 19148 --- [FoodRescue] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-01T19:02:40.479+05:30  INFO 19148 --- [FoodRescue] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.33.Final
+2025-11-01T19:02:40.568+05:30  INFO 19148 --- [FoodRescue] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-11-01T19:02:41.418+05:30  INFO 19148 --- [FoodRescue] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-01T19:02:41.499+05:30  INFO 19148 --- [FoodRescue] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-11-01T19:02:41.949+05:30  INFO 19148 --- [FoodRescue] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5891b7c5
+2025-11-01T19:02:41.953+05:30  INFO 19148 --- [FoodRescue] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-11-01T19:02:42.072+05:30  WARN 19148 --- [FoodRescue] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-01T19:02:42.075+05:30  WARN 19148 --- [FoodRescue] [main] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-11-01T19:02:42.137+05:30  INFO 19148 --- [FoodRescue] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-01T19:02:44.584+05:30  INFO 19148 --- [FoodRescue] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-01T19:02:44.794+05:30  INFO 19148 --- [FoodRescue] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-01T19:02:45.719+05:30  INFO 19148 --- [FoodRescue] [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-11-01T19:02:47.155+05:30  WARN 19148 --- [FoodRescue] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-01T19:02:47.216+05:30  INFO 19148 --- [FoodRescue] [main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2025-11-01T19:02:47.352+05:30  INFO 19148 --- [FoodRescue] [main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page template: index
+2025-11-01T19:02:48.933+05:30  INFO 19148 --- [FoodRescue] [main] c.e.F.FoodRescueApplicationTests         : Started FoodRescueApplicationTests in 12.911 seconds (process running for 15.284)
+2025-11-01T19:02:50.376+05:30  INFO 19148 --- [FoodRescue] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-01T19:02:50.382+05:30  INFO 19148 --- [FoodRescue] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-11-01T19:02:50.406+05:30  INFO 19148 --- [FoodRescue] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-11-01T19:03:00.138+05:30  INFO 13376 --- [FoodRescue] [restartedMain] c.e.FoodRescue.FoodRescueApplication     : Starting FoodRescueApplication using Java 17.0.12 with PID 13376 (C:\Users\hp\Downloads\FoodRescue\FoodRescue\target\classes started by hp in C:\Users\hp\Downloads\FoodRescue\FoodRescue)
+2025-11-01T19:03:00.142+05:30 DEBUG 13376 --- [FoodRescue] [restartedMain] c.e.FoodRescue.FoodRescueApplication     : Running with Spring Boot v3.5.7, Spring v6.2.12
+2025-11-01T19:03:00.143+05:30  INFO 13376 --- [FoodRescue] [restartedMain] c.e.FoodRescue.FoodRescueApplication     : No active profile set, falling back to 1 default profile: "default"
+2025-11-01T19:03:00.267+05:30  INFO 13376 --- [FoodRescue] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-11-01T19:03:00.268+05:30  INFO 13376 --- [FoodRescue] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-11-01T19:03:01.904+05:30  INFO 13376 --- [FoodRescue] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-01T19:03:02.089+05:30  INFO 13376 --- [FoodRescue] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 161 ms. Found 7 JPA repository interfaces.
+2025-11-01T19:03:03.289+05:30  INFO 13376 --- [FoodRescue] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2025-11-01T19:03:03.320+05:30  INFO 13376 --- [FoodRescue] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-01T19:03:03.322+05:30  INFO 13376 --- [FoodRescue] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2025-11-01T19:03:03.453+05:30  INFO 13376 --- [FoodRescue] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-01T19:03:03.454+05:30  INFO 13376 --- [FoodRescue] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3185 ms
+2025-11-01T19:03:03.791+05:30  INFO 13376 --- [FoodRescue] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-01T19:03:03.893+05:30  INFO 13376 --- [FoodRescue] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.33.Final
+2025-11-01T19:03:03.968+05:30  INFO 13376 --- [FoodRescue] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-11-01T19:03:04.458+05:30  INFO 13376 --- [FoodRescue] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-01T19:03:04.522+05:30  INFO 13376 --- [FoodRescue] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-11-01T19:03:04.805+05:30  INFO 13376 --- [FoodRescue] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@219c2cfe
+2025-11-01T19:03:04.808+05:30  INFO 13376 --- [FoodRescue] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-11-01T19:03:04.912+05:30  WARN 13376 --- [FoodRescue] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-01T19:03:04.914+05:30  WARN 13376 --- [FoodRescue] [restartedMain] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-11-01T19:03:04.963+05:30  INFO 13376 --- [FoodRescue] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-01T19:03:07.079+05:30  INFO 13376 --- [FoodRescue] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-01T19:03:07.407+05:30  INFO 13376 --- [FoodRescue] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-01T19:03:08.144+05:30  INFO 13376 --- [FoodRescue] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-11-01T19:03:08.852+05:30  WARN 13376 --- [FoodRescue] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-01T19:03:08.963+05:30  INFO 13376 --- [FoodRescue] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2025-11-01T19:03:09.113+05:30  INFO 13376 --- [FoodRescue] [restartedMain] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page template: index
+2025-11-01T19:03:09.499+05:30  INFO 13376 --- [FoodRescue] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-11-01T19:03:09.522+05:30  INFO 13376 --- [FoodRescue] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2025-11-01T19:03:09.532+05:30  INFO 13376 --- [FoodRescue] [restartedMain] c.e.FoodRescue.FoodRescueApplication     : Started FoodRescueApplication in 10.574 seconds (process running for 11.79)

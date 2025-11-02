@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Register - Admin</title>
+    <link rel="stylesheet" th:href="@{/css/styles.css}" />
+  </head>
+  <body class="auth-page">
+    <div class="card auth-card">
+      <h2>Register as Admin</h2>
+      <form method="post" th:action="@{/register-admin}" th:object="${admin}">
+        <input type="text" th:field="*{name}" placeholder="Name" />
+        <input type="email" th:field="*{email}" placeholder="Email" />
+        <input type="password" th:field="*{password}" placeholder="Password" />
+        <input type="text" th:field="*{phone}" placeholder="Phone" />
+        <button type="submit">Register</button>
+      </form>
+      <p>Already have an account? <a th:href="@{/login}">Login</a></p>
+    </div>
+  </body>
+</html>

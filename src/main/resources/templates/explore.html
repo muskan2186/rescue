@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Explore - FoodRescue</title>
+    <link rel="stylesheet" th:href="@{/css/styles.css}" />
+    <script th:src="@{/js/main.js}"></script>
+  </head>
+  <body>
+    <nav class="navbar">
+      <a href="/explore">Explore</a>
+      <a th:href="@{/logout}">Logout</a>
+    </nav>
+    <div class="container">
+      <h1>Available Food</h1>
+      <div class="grid">
+        <div class="card food-card" th:each="food : ${foods}">
+          <img
+            th:src="${food.imagePath != null} ? ${food.imagePath} : '/images/placeholder.png'"
+            alt="food" />
+          <h3 th:text="${food.name}">Food name</h3>
+          <p>Quantity: <span th:text="${food.quantity}">1</span></p>
+          <p>Location: <span th:text="${food.location}">Location</span></p>
+          <p>Expires: <span th:text="${food.expiryTime}">time</span></p>
+          <div class="actions">
+            <button onclick="collect()">Collect Food</button>
+            <button>Order for Delivery</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

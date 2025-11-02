@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Login - FoodRescue</title>
+    <link rel="stylesheet" th:href="@{/css/styles.css}" />
+  </head>
+  <body class="auth-page">
+    <div class="card auth-card">
+      <h2>FoodRescue</h2>
+      <form method="post" th:action="@{/login}">
+        <label>Email</label>
+        <input type="text" name="username" />
+        <label>Password</label>
+        <input type="password" name="password" />
+        <button type="submit">Login</button>
+      </form>
+      <p>
+        Register as <a th:href="@{/register-user}">User</a> or
+        <a th:href="@{/register-admin}">Admin</a>
+      </p>
+    </div>
+  </body>
+</html>

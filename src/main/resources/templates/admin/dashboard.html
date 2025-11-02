@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" th:href="@{/css/styles.css}" />
+    <script th:src="@{/js/main.js}"></script>
+  </head>
+  <body>
+    <nav class="navbar">
+      <a href="/admin/dashboard">Dashboard</a>
+      <a th:href="@{/logout}">Logout</a>
+    </nav>
+    <div class="container">
+      <h1>Donated Foods</h1>
+      <a href="/admin/add-food">Add Food</a>
+      <div class="grid">
+        <div class="card" th:each="food : ${foods}">
+          <h3 th:text="${food.name}">Food</h3>
+          <p th:text="${food.quantity}">qty</p>
+        </div>
+      </div>
+
+      <h2>Feedback</h2>
+      <div th:each="f : ${feedbacks}">
+        <p
+          th:text="${f.user != null ? f.user.name : 'Anonymous'} + ': ' + ${f.message}">
+          feedback
+        </p>
+      </div>
+    </div>
+  </body>
+</html>

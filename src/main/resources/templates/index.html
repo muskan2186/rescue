@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+  <head th:replace="~{fragments/layout :: header}">
+    <title>Food Rescue - Welcome</title>
+  </head>
+  <body class="d-flex flex-column min-vh-100">
+    <nav th:replace="~{fragments/layout :: navigation}"></nav>
+
+    <div th:replace="~{fragments/layout :: messages}"></div>
+
+    <main class="flex-shrink-0">
+      <div class="container py-5">
+        <div class="text-center mb-5">
+          <h1 class="display-4">Welcome to Food Rescue</h1>
+          <p class="lead">
+            Join us in reducing food waste and helping those in need
+          </p>
+        </div>
+
+        <div class="row justify-content-center">
+          <div class="col-md-10">
+            <div class="row g-4">
+              <!-- User Role Card -->
+              <div class="col-md-6">
+                <div class="card h-100 shadow">
+                  <div class="card-body text-center p-5">
+                    <i
+                      class="bi bi-person-circle display-4 mb-3 text-primary"></i>
+                    <h2 class="card-title">Looking for Food?</h2>
+                    <p class="card-text">
+                      Browse available food items, place orders, and help reduce
+                      food waste while getting access to quality food.
+                    </p>
+                    <div class="mt-4">
+                      <a
+                        th:href="@{/register-user}"
+                        class="btn btn-primary btn-lg me-2"
+                        >Sign Up</a
+                      >
+                      <a
+                        th:href="@{/user/login}"
+                        class="btn btn-outline-primary btn-lg"
+                        >Login</a
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Admin Role Card -->
+              <div class="col-md-6">
+                <div class="card h-100 shadow">
+                  <div class="card-body text-center p-5">
+                    <i class="bi bi-building display-4 mb-3 text-success"></i>
+                    <h2 class="card-title">Restaurant/Admin?</h2>
+                    <p class="card-text">
+                      Register your restaurant, list available food items, and
+                      manage orders. Help us create a sustainable food
+                      ecosystem.
+                    </p>
+                    <div class="mt-4">
+                      <a
+                        th:href="@{/register-admin}"
+                        class="btn btn-success btn-lg me-2"
+                        >Register</a
+                      >
+                      <a
+                        th:href="@{/admin/login}"
+                        class="btn btn-outline-success btn-lg"
+                        >Login</a
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Features Section -->
+        <div class="row mt-5 pt-5">
+          <div class="col-12 text-center mb-4">
+            <h2>Why Choose Food Rescue?</h2>
+          </div>
+          <div class="col-md-4">
+            <div class="text-center mb-4">
+              <i class="bi bi-heart-fill text-danger display-4"></i>
+              <h3 class="h4 mt-3">Fight Food Waste</h3>
+              <p>
+                Help reduce food waste by connecting surplus food with people
+                who need it.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="text-center mb-4">
+              <i class="bi bi-shield-check text-success display-4"></i>
+              <h3 class="h4 mt-3">Quality Assured</h3>
+              <p>
+                All food items are verified and quality-checked before being
+                made available.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="text-center mb-4">
+              <i class="bi bi-geo-alt-fill text-primary display-4"></i>
+              <h3 class="h4 mt-3">Local Impact</h3>
+              <p>
+                Connect with local restaurants and make a difference in your
+                community.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer th:replace="~{fragments/layout :: footer}"></footer>
+  </body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Add Food</title>
+    <link rel="stylesheet" th:href="@{/css/styles.css}" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Add Food</h1>
+      <form method="post" th:action="@{/admin/add-food}" th:object="${food}">
+        <input type="text" th:field="*{name}" placeholder="Name" />
+        <input type="text" th:field="*{quantity}" placeholder="Quantity" />
+        <input type="text" th:field="*{location}" placeholder="Location" />
+        <input type="text" th:field="*{imagePath}" placeholder="Image path" />
+        <input type="datetime-local" th:field="*{expiryTime}" />
+        <button type="submit">Save</button>
+      </form>
+    </div>
+  </body>
+</html>
